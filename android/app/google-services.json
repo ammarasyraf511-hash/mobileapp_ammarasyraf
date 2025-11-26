@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "752570353678",
+    "firebase_url": "https://assesstment-3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "assesstment-3",
+    "storage_bucket": "assesstment-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752570353678:android:26950ca1f160fdc8c4145f",
+        "android_client_info": {
+          "package_name": "com.ammar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg2S121ZeMIf-opGPXeGRVX5x0UQSrICA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752570353678:android:74f3256ee3f17022c4145f",
+        "android_client_info": {
+          "package_name": "com.example.exercise_1a2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg2S121ZeMIf-opGPXeGRVX5x0UQSrICA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
